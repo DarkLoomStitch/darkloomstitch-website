@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Bell Cross Stitch Pattern | DarkLoomStitch</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px;
+      background: #17131b;
+      color: #f3e9dc;
+      font-family: Georgia, serif;
+      text-align: center;
+    }
+
+    header {
+      padding: 12px;
+      color: #d9b77b;
+      font-size: 20px;
+      letter-spacing: 2px;
+    }
+
+    main {
+      max-width: 680px;
+      margin: 28px auto;
+      padding: 30px 24px;
+      border: 1px solid #493a2b;
+      border-radius: 12px;
+      background: #211b24;
+    }
+
+    .eyebrow {
+      color: #d9b77b;
+      font-size: 14px;
+      letter-spacing: 3px;
+    }
+
+    h1 {
+      color: #e5c98c;
+      font-size: 36px;
+    }
+
+    .description {
+      line-height: 1.6;
+    }
+
+    .preview {
+      display: block;
+      width: 100%;
+      max-width: 500px;
+      height: auto;
+      margin: 24px auto;
+      border-radius: 8px;
+    }
+
+    .button {
+      display: inline-block;
+      margin: 12px;
+      padding: 16px 24px;
+      border-radius: 6px;
+      background: #75142b;
+      color: #fff4e8;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .button:hover {
+      background: #921b39;
+    }
+
+    .note {
+      color: #c9bdad;
+      font-size: 14px;
+    }
+
+    footer {
+      padding: 20px;
+      color: #b8aa9a;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>✦ DarkLoomStitch ✦</header>
+
+  <main>
+    <p class="eyebrow">FREE CROSS STITCH PDF</p>
+    <h1>Gothic Christmas Bell</h1>
+
+    <p class="description">
+      A golden bell with a burgundy and ivory ribbon — a free holiday
+      cross stitch pattern from DarkLoomStitch.
+    </p>
+
+    <img
+      class="preview"
+      src="111.jpg"
+      alt="Gothic Christmas bell cross stitch pattern"
+    >
+
+    <a
+      class="button"
+      href="https://github.com/DarkLoomStitch/darkloomstitch-website/releases/download/free-bell-pattern-v1/Bell.pdf"
+    >
+      ↓ Download Free PDF
+    </a>
+
+    <p class="note">No purchase required. Free instant download.</p>
+    <p>Visit the DarkLoomStitch Etsy shop for more patterns.</p>
+  </main>
+
+  <footer>© 2026 DarkLoomStitch</footer>
+</body>
+</html>
